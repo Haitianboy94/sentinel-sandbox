@@ -41,7 +41,7 @@ class Calendar:
         for existing in self._bookings:
             if existing.room != room:
                 continue
-            if existing.check_in <= check_in < existing.check_out:
+            if existing.check_in < check_out and check_in < existing.check_out:
                 return False
         return True
 
